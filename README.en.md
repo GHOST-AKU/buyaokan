@@ -1,5 +1,7 @@
 # Input Device Tester
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
+
 [中文](README.md)
 
 A lightweight, local-first Windows utility for checking whether your keyboard, mouse, touchpad, and other HID devices are actually being detected — and whether their input events work in real time.
