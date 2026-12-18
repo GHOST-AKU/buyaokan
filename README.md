@@ -1,5 +1,8 @@
 # Input Device Tester
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0V82CLC7G)
+[![Liberapay](https://img.shields.io/badge/Liberapay-Donate-F6C915?logo=liberapay&logoColor=black)](https://liberapay.com/GHOST_AKU/)
+
 [English](README.en.md)
 
 一个轻量、完全本地运行的 Windows 输入设备自检工具。用它快速确认：**键盘、鼠标、触摸板和其他 HID 设备到底有没有被 Windows 正确识别，以及输入事件是否真的正常。**
